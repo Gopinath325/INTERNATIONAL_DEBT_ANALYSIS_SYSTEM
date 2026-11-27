@@ -1,0 +1,12 @@
+
+country,indicator,debt
+India,Long Term Debt,500000000
+USA,Long Term Debt,900000000
+China,Long Term Debt,800000000
+Japan,Long Term Debt,700000000
+Brazil,Long Term Debt,300000000
+India,Interest Payments,50000000
+USA,Interest Payments,80000000
+China,Interest Payments,70000000
+Japan,Interest Payments,60000000
+Brazil,Interest Payments,30000000
